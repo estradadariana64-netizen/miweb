@@ -1,0 +1,4 @@
+Esta es una nueva línea para probar git diff
+Esta es una nueva línea para probar git diff
+Esta línea fue añadida desde la rama ramab
+git add archivo.txt
